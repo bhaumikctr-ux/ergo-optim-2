@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="512" viewBox="0 0 1000 512" role="img" aria-label="AWS Trainium software stack highlighting covex-neuron">
+  <title>AWS Trainium Software Stack — covex-neuron</title>
+  <style>
+    .f { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Helvetica, Arial, sans-serif; }
+    .leg { font-size: 12px; font-weight: 600; fill: #525F7F; }
+    .leg-strong { font-size: 12px; font-weight: 600; fill: #0A2540; }
+    .layer { font-size: 12.5px; font-weight: 600; fill: #0A2540; }
+
+    .h-hero { font-size: 13px; font-weight: 700; fill: #FFFFFF; letter-spacing: -0.1px; }
+    .p-hero { font-size: 11px; font-weight: 400; fill: #E0E7FF; }
+
+    .h-act { font-size: 12.5px; font-weight: 600; fill: #0A2540; }
+    .p-act { font-size: 11px; font-weight: 400; fill: #525F7F; }
+
+    .h-eco { font-size: 12.5px; font-weight: 500; fill: #425466; }
+    .p-eco { font-size: 11px; font-weight: 400; fill: #697386; }
+
+    .h-hw { font-size: 13px; font-weight: 600; fill: #FFFFFF; text-anchor: middle; }
+    .p-hw { font-size: 11px; font-weight: 400; fill: #94A3B8; text-anchor: middle; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="999" height="511" rx="10" fill="#FAFBFD" stroke="#E3E8EE" stroke-width="1"/>
+
+  <!-- Minimal Legend Strip (no duplicated section title) -->
+  <rect x="32" y="21" width="12" height="12" rx="3" fill="#4F46E5"/>
+  <text x="51" y="31.5" class="f leg-strong">Covex Engine</text>
+
+  <rect x="158" y="21" width="14" height="12" rx="2.5" fill="#FFFFFF" stroke="#D8E0EA" stroke-width="1"/>
+  <rect x="158" y="21" width="3.5" height="12" rx="1" fill="#4F46E5"/>
+  <text x="179" y="31.5" class="f leg">Active Inference Stack</text>
+
+  <rect x="340" y="21" width="12" height="12" rx="2.5" fill="#F2F5F9" stroke="#E3E8EE" stroke-width="1"/>
+  <text x="359" y="31.5" class="f leg">AWS Trainium Ecosystem</text>
+
+  <line x1="32" y1="47" x2="968" y2="47" stroke="#E8EEF4" stroke-width="1"/>
+
+  <text x="32" y="92" class="f layer">Workloads</text>
+  <rect x="180" y="62" width="189.5" height="52" rx="6" fill="#F2F5F9" stroke="#E3E8EE" stroke-width="1"/>
+  <text x="194" y="84" class="f h-eco">Pre-Training</text>
+  <text x="194" y="101" class="f p-eco">Foundation Models</text>
+  <rect x="379.5" y="62" width="189.5" height="52" rx="6" fill="#F2F5F9" stroke="#E3E8EE" stroke-width="1"/>
+  <text x="393.5" y="84" class="f h-eco">Post-Training &amp; RL</text>
+  <text x="393.5" y="101" class="f p-eco">Rollouts &amp; Alignment</text>
+  <rect x="579" y="62" width="189.5" height="52" rx="6" fill="#FFFFFF" stroke="#D8E0EA" stroke-width="1"/>
+  <path d="M 583 62.5 L 583 113.5 A 3.5 3.5 0 0 1 579.5 110 L 579.5 66 A 3.5 3.5 0 0 1 583 62.5 Z" fill="#4F46E5"/>
+  <text x="595" y="84" class="f h-act">Online Inference</text>
+  <text x="595" y="101" class="f p-act">Agentic &amp; Ergo 512K</text>
+  <rect x="778.5" y="62" width="189.5" height="52" rx="6" fill="#F2F5F9" stroke="#E3E8EE" stroke-width="1"/>
+  <text x="792.5" y="84" class="f h-eco">Offline Inference</text>
+  <text x="792.5" y="101" class="f p-eco">Batch Throughput</text>
+  <text x="32" y="154" class="f layer">ML Libraries</text>
+  <rect x="180" y="124" width="256" height="52" rx="6" fill="#F2F5F9" stroke="#E3E8EE" stroke-width="1"/>
+  <text x="194" y="146" class="f h-eco">Training Frameworks</text>
+  <text x="194" y="163" class="f p-eco">TorchTitan &amp; Megatron</text>
+  <rect x="446" y="124" width="256" height="52" rx="6" fill="#4F46E5" stroke="#4338CA" stroke-width="1"/>
+  <text x="461" y="146" class="f h-hero">covex-neuron</text>
+  <text x="461" y="163" class="f p-hero">vLLM Serving · Hybrid DCP · Overcommit</text>
+  <rect x="712" y="124" width="256" height="52" rx="6" fill="#FFFFFF" stroke="#D8E0EA" stroke-width="1"/>
+  <path d="M 716 124.5 L 716 175.5 A 3.5 3.5 0 0 1 712.5 172 L 712.5 128 A 3.5 3.5 0 0 1 716 124.5 Z" fill="#4F46E5"/>
+  <text x="728" y="146" class="f h-act">Custom NKI Kernels</text>
+  <text x="728" y="163" class="f p-act">Block-Sparse &amp; Decode MoE · Attention</text>
+  <text x="32" y="216" class="f layer">Interfaces</text>
+  <rect x="180" y="186" width="256" height="52" rx="6" fill="#FFFFFF" stroke="#D8E0EA" stroke-width="1"/>
+  <path d="M 184 186.5 L 184 237.5 A 3.5 3.5 0 0 1 180.5 234 L 180.5 190 A 3.5 3.5 0 0 1 184 186.5 Z" fill="#4F46E5"/>
+  <text x="196" y="208" class="f h-act">PyTorch &amp; TorchNeuron</text>
+  <text x="196" y="225" class="f p-act">Graph Capture · MXFP4→FP8 Sharding</text>
+  <rect x="446" y="186" width="256" height="52" rx="6" fill="#F2F5F9" stroke="#E3E8EE" stroke-width="1"/>
+  <text x="460" y="208" class="f h-eco">JAX NeuronX</text>
+  <text x="460" y="225" class="f p-eco">XLA Lowering</text>
+  <rect x="712" y="186" width="256" height="52" rx="6" fill="#FFFFFF" stroke="#D8E0EA" stroke-width="1"/>
+  <path d="M 716 186.5 L 716 237.5 A 3.5 3.5 0 0 1 712.5 234 L 712.5 190 A 3.5 3.5 0 0 1 716 186.5 Z" fill="#4F46E5"/>
+  <text x="728" y="208" class="f h-act">Neuron Kernel Interface</text>
+  <text x="728" y="225" class="f p-act">Direct SBUF, PSUM &amp; TensorEngine</text>
+  <text x="32" y="278" class="f layer">Developer Tools</text>
+  <rect x="180" y="248" width="256" height="52" rx="6" fill="#F2F5F9" stroke="#E3E8EE" stroke-width="1"/>
+  <text x="194" y="270" class="f h-eco">Neuron Profiler</text>
+  <text x="194" y="287" class="f p-eco">NEFF Step &amp; HBM Bandwidth Audits</text>
+  <rect x="446" y="248" width="256" height="52" rx="6" fill="#FFFFFF" stroke="#D8E0EA" stroke-width="1"/>
+  <path d="M 450 248.5 L 450 299.5 A 3.5 3.5 0 0 1 446.5 296 L 446.5 252 A 3.5 3.5 0 0 1 450 248.5 Z" fill="#4F46E5"/>
+  <text x="462" y="270" class="f h-act">Benchmarking &amp; Validation</text>
+  <text x="462" y="287" class="f p-act">1h AgentX C1–C32 P90 &amp; GSM8K Eval</text>
+  <rect x="712" y="248" width="256" height="52" rx="6" fill="#F2F5F9" stroke="#E3E8EE" stroke-width="1"/>
+  <text x="726" y="270" class="f h-eco">Kernel Profiling &amp; Sim</text>
+  <text x="726" y="287" class="f p-eco">Hardware Verification</text>
+  <text x="32" y="340" class="f layer">Deployment</text>
+  <rect x="180" y="310" width="256" height="52" rx="6" fill="#FFFFFF" stroke="#D8E0EA" stroke-width="1"/>
+  <path d="M 184 310.5 L 184 361.5 A 3.5 3.5 0 0 1 180.5 358 L 180.5 314 A 3.5 3.5 0 0 1 184 310.5 Z" fill="#4F46E5"/>
+  <text x="196" y="332" class="f h-act">Single-Node Serving</text>
+  <text x="196" y="349" class="f p-act">1.1T Ergo on One trn2.48xlarge</text>
+  <rect x="446" y="310" width="256" height="52" rx="6" fill="#F2F5F9" stroke="#E3E8EE" stroke-width="1"/>
+  <text x="460" y="332" class="f h-eco">Multi-Node Orchestration</text>
+  <text x="460" y="349" class="f p-eco">Disaggregated &amp; Replica Routing</text>
+  <rect x="712" y="310" width="256" height="52" rx="6" fill="#F2F5F9" stroke="#E3E8EE" stroke-width="1"/>
+  <text x="726" y="332" class="f h-eco">Containers &amp; Kubernetes</text>
+  <text x="726" y="349" class="f p-eco">Neuron DLAMI &amp; EKS</text>
+  <text x="32" y="402" class="f layer">Neuron Base</text>
+  <rect x="180" y="372" width="389" height="52" rx="6" fill="#F2F5F9" stroke="#E3E8EE" stroke-width="1"/>
+  <text x="194" y="394" class="f h-eco">Neuron Compiler (neuronx-cc)</text>
+  <text x="194" y="411" class="f p-eco">Static Bucketed NEFF Compilation</text>
+  <rect x="579" y="372" width="389" height="52" rx="6" fill="#FFFFFF" stroke="#D8E0EA" stroke-width="1"/>
+  <path d="M 583 372.5 L 583 423.5 A 3.5 3.5 0 0 1 579.5 420 L 579.5 376 A 3.5 3.5 0 0 1 583 372.5 Z" fill="#4F46E5"/>
+  <text x="595" y="394" class="f h-act">Neuron Runtime &amp; Collectives</text>
+  <text x="595" y="411" class="f p-act">TP=64 · DCP=8 · LNC=2 Execution</text>
+  <text x="32" y="464" class="f layer">Hardware</text>
+  <rect x="180" y="434" width="788" height="52" rx="6" fill="#0A2540" stroke="#0A2540" stroke-width="1"/>
+  <text x="574.0" y="456" class="f h-hw">AWS Trainium2 Silicon</text>
+  <text x="574.0" y="473" class="f p-hw">trn2.48xlarge · 16 Trainium2 Chips · 64 Logical NeuronCores (LNC=2) · 1.5 TiB HBM3</text>
+</svg>

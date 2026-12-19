@@ -1,0 +1,103 @@
+{
+  "model": "zai-org/GLM-5.3-Flash",
+  "checkpoint_revision": "eb9eb208eb0d988989d07a6a12d0fdeb5f52574a",
+  "engine_repository": "https://github.com/HolboxAI/covex-trnrt",
+  "engine_upstream": "https://github.com/RunanywhereAI/trnrt",
+  "shipped_commit": "dc973a2525804ea8aee3f80c661eb3188b89aaa4",
+  "merged_main_commit": "a7df0227773701921cd2e070bd1aa4ae3b3c37a4",
+  "measured_campaign_commit": "040739601a9abda4108e7fa90b7978367800f5ce",
+  "measured_campaign_base": "8b1a3b033b9796c80a4425bf47dd53fafe4cc3bb",
+  "provenance_note": "Measured on local 0.2.0-based campaign commit 0407396 before stripping internal launcher scripts and porting RadixCache.preserve_strided_ckpts cleanly to dc973a2 (merged on main as a7df022).",
+  "instance_type": "trn2.48xlarge",
+  "chips_used": 8,
+  "logical_neuroncores": 32,
+  "lnc": 2,
+  "neuron_sdk": "2.32 (neuronx-cc 2.27.5334, libtorch-neuronx-lite 2.11.0.1.0.1284, runtime 2.34.10)",
+  "workload": "AgentX (semianalysis_cc_traces_weka_062126, agentx-harness 1.0.12, 1M max context)",
+  "client_command": "taskset -c 0-47 agentx profile --url http://HOST:8000 --endpoint /v1/chat/completions --model glm --tokenizer /models/GLM-5.3-Flash --tokenizer-trust-remote-code --max-context-length 1048576 --concurrency 32 --public-dataset semianalysis_cc_traces_weka_062126 --output-artifact-dir OUT_DIR/artifacts",
+  "scorer": "benchmarks/agentx/score.py (--chips 8)",
+  "sanitized_records": {
+    "covex": "2026-11-30-glm-5.3-flash-agentx-c32/covex/profile_export.jsonl",
+    "stock": "2026-11-30-glm-5.3-flash-agentx-c32/stock/profile_export.jsonl"
+  },
+  "acceptance_mode": "real",
+  "serve_args": "--preset throughput --host-cache-gb 24 --host-cache-save-once --schedule-policy lpm --radix-eviction-policy tlru --radix-eviction-policy-config '{\"threshold\":4096,\"next_prompt_estimate\":2048}'",
+  "env": {
+    "TRNRT_PRESERVE_STRIDED_CKPTS": "8192",
+    "docker_cpuset_cpus": "0-39,48-87,96-135,144-183"
+  },
+  "accuracy": {
+    "gsm8k_5shot_strict_em": 0.9757,
+    "gsm8k_5shot_flexible_em": 0.975,
+    "problems": 1319,
+    "needle_pass": true
+  },
+  "same_box_baseline_c32": {
+    "concurrency": 32,
+    "valid_submission": true,
+    "duration_s": 3622.9,
+    "profiling_requests_ok": 1306,
+    "profiling_requests_error": 0,
+    "warmup_requests_ok": 129,
+    "warmup_requests_error": 225,
+    "warmup_error_type": "InvalidInferenceResultError",
+    "requests_per_min": 21.629,
+    "cache_hit_pct": 91.51,
+    "mean_input_tokens": 112411,
+    "mean_output_tokens": 818,
+    "p90_interactivity_tok_s_per_user": 10.798,
+    "mean_interactivity_tok_s_per_user": 13.87,
+    "itl_p50_ms": 64.11,
+    "itl_p90_ms": 92.614,
+    "ttft_p50_s": 29.16,
+    "ttft_p90_s": 50.81,
+    "e2e_p50_s": 54.31,
+    "e2e_p90_s": 165.2,
+    "input_tok_s": 40523.0,
+    "output_tok_s": 295.05,
+    "total_tok_s_per_chip": 5102.3,
+    "output_tok_s_per_chip": 36.881,
+    "price_usd_per_chip_hour": {
+      "aws_capacity_block": 2.235,
+      "semianalysis_modeled_tco": 0.58
+    },
+    "total_tokens_per_usd_millions": {
+      "aws_capacity_block_2.235": 8.218,
+      "semianalysis_modeled_tco_0.58": 31.669
+    }
+  },
+  "covex_c32": {
+    "concurrency": 32,
+    "valid_submission": true,
+    "duration_s": 3625.9,
+    "profiling_requests_ok": 1375,
+    "profiling_requests_error": 0,
+    "warmup_requests_ok": 137,
+    "warmup_requests_error": 217,
+    "warmup_error_type": "InvalidInferenceResultError",
+    "requests_per_min": 22.753,
+    "cache_hit_pct": 92.22,
+    "mean_input_tokens": 115170,
+    "mean_output_tokens": 834,
+    "p90_interactivity_tok_s_per_user": 10.829,
+    "mean_interactivity_tok_s_per_user": 14.39,
+    "itl_p50_ms": 62.08,
+    "itl_p90_ms": 92.348,
+    "ttft_p50_s": 25.8,
+    "ttft_p90_s": 46.91,
+    "e2e_p50_s": 51.0,
+    "e2e_p90_s": 164.36,
+    "input_tok_s": 43674.0,
+    "output_tok_s": 316.28,
+    "total_tok_s_per_chip": 5498.8,
+    "output_tok_s_per_chip": 39.535,
+    "price_usd_per_chip_hour": {
+      "aws_capacity_block": 2.235,
+      "semianalysis_modeled_tco": 0.58
+    },
+    "total_tokens_per_usd_millions": {
+      "aws_capacity_block_2.235": 8.857,
+      "semianalysis_modeled_tco_0.58": 34.13
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-06",
+  "model": "Amazon-FMR/Ergo",
+  "checkpoint_revision": "746d7568105afa62f08e88f7632cef007897e1be",
+  "instance_type": "trn2.48xlarge",
+  "chips_used": 16,
+  "logical_neuroncores": 64,
+  "parallelism": {
+    "tensor_parallel_size": 64,
+    "decode_context_parallel_size": 8
+  },
+  "neuron_sdk": "2.33 (vllm-neuron 0.29.0.1.2.0)",
+  "engine": "working vllm-neuron fork at d969b68 (not public): the Ergo commits proposed in issue #7 plus fix/overcommit-blocked-prefill",
+  "workload": "AgentX (semianalysis_cc_traces_weka_062126, agentx-harness 1.0.12, 512K max context, --warmup-requests-per-lane 1)",
+  "scorer": "benchmarks/agentx/score.py (--chips 16)",
+  "sanitized_records": {
+    "c24": "2026-12-06-ergo-agentx-c24-c32/c24/profile_export.jsonl",
+    "c32": "2026-12-06-ergo-agentx-c24-c32/c32/profile_export.jsonl"
+  },
+  "points": {
+    "c24": {
+      "concurrency": 24,
+      "decode_batch_bucket": 32,
+      "valid_window_1h": true,
+      "valid_submission": true,
+      "duration_s": 3628.0,
+      "profiling_requests_ok": 136,
+      "profiling_requests_error": 0,
+      "warmup_requests_ok": 19,
+      "warmup_requests_error": 32,
+      "requests_per_min": 2.249,
+      "mean_input_tokens": 104064,
+      "mean_output_tokens": 376,
+      "p90_interactivity_tok_s_per_user": 0.567,
+      "mean_interactivity_tok_s_per_user": 0.89,
+      "itl_p50_ms": 939.5,
+      "itl_p90_ms": 1763.57,
+      "ttft_p50_s": 107.32,
+      "ttft_p90_s": 318.27,
+      "e2e_p50_s": 321.06,
+      "e2e_p90_s": 1267.11,
+      "input_tok_s": 3900.9,
+      "output_tok_s": 14.08,
+      "total_tok_s_per_chip": 244.7,
+      "output_tok_s_per_chip": 0.88,
+      "total_tokens_per_usd_millions_derived": {
+        "semianalysis_tco_0.58": 1.519,
+        "aws_capacity_block_2.235": 0.394
+      }
+    },
+    "c32": {
+      "concurrency": 32,
+      "decode_batch_bucket": 32,
+      "valid_window_1h": true,
+      "valid_submission": true,
+      "duration_s": 3609.3,
+      "profiling_requests_ok": 100,
+      "profiling_requests_error": 0,
+      "warmup_requests_ok": 20,
+      "warmup_requests_error": 47,
+      "requests_per_min": 1.662,
+      "mean_input_tokens": 100464,
+      "mean_output_tokens": 397,
+      "p90_interactivity_tok_s_per_user": 0.461,
+      "mean_interactivity_tok_s_per_user": 0.63,
+      "itl_p50_ms": 1133.82,
+      "itl_p90_ms": 2169.663,
+      "ttft_p50_s": 482.53,
+      "ttft_p90_s": 610.84,
+      "e2e_p50_s": 829.5,
+      "e2e_p90_s": 1577.45,
+      "input_tok_s": 2783.5,
+      "output_tok_s": 10.99,
+      "total_tok_s_per_chip": 174.7,
+      "output_tok_s_per_chip": 0.687,
+      "total_tokens_per_usd_millions_derived": {
+        "semianalysis_tco_0.58": 1.084,
+        "aws_capacity_block_2.235": 0.281
+      }
+    }
+  }
+}

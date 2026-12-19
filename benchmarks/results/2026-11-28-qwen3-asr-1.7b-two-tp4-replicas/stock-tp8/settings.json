@@ -1,0 +1,10 @@
+{
+  "model": "/home/ubuntu/models/Qwen3-ASR-1.7B",
+  "checkpoint": "Qwen/Qwen3-ASR-1.7B",
+  "revision": "7278e1e70fe206f11671096ffdd38061171dd6e5",
+  "config_sha256": "2e74a751548b8ad7d7526d29365ad8144c345d8b412b1152d25dc6698452712f",
+  "python": "/home/ubuntu/campaign-src.nDlaZifa/venv-upstream/bin/python",
+  "cores": "0-7",
+  "cpus": "0-23",
+  "upstream": true
+}

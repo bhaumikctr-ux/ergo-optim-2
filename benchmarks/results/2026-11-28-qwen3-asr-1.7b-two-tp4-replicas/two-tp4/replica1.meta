@@ -1,0 +1,20 @@
+arm=R4 tp=4 pair=0 cores=4-7 commit=8e470e8 profile=0
+COVEX_ARM=asr-U2
+COVEX_PROVENANCE_DIR=/home/ubuntu/campaign-20261128T031803Z-4f2592b0-cbb4-417e-9cd3-b4d62d37f928/results/asr-U2/provenance
+NEURON_VISIBLE_DEVICES=4-7
+{
+  "neuron_config": {
+    "quantization": "bf16",
+    "num_batched_tokens_buckets": [128, 256, 512, 1024],
+    "num_seqs_buckets": [1, 2, 4, 8, 16],
+    
+    "on_device_sampling_config": {"all_greedy": true}
+  },
+  "encoder_neuron_config": {
+    "num_encoder_input_buckets": [4],
+    "encoder_attention_block_size": 128,
+    "encoder_cache_num_blocks": 64,
+    "dp_size": 4
+  }
+}
+cpus=taskset -c 12-23

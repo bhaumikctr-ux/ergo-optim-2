@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="372" viewBox="0 0 1000 372" role="img" aria-label="Amazon Ergo AgentX P90 tokens per second per user from C1 to C32">
+  <title>Amazon Ergo on Trainium2 — AgentX P90 (tok/s/user)</title>
+  <style>
+    .f { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Helvetica, Arial, sans-serif; font-variant-numeric: tabular-nums; }
+    .leg-active { font-size: 13px; font-weight: 600; fill: #0A2540; }
+    .leg-base { font-size: 13px; font-weight: 500; fill: #525F7F; }
+    .meta { font-size: 12.5px; font-weight: 500; fill: #697386; text-anchor: end; }
+    .axis-y { font-size: 12.5px; font-weight: 600; fill: #525F7F; text-anchor: middle; }
+    .tick-y { font-size: 12.5px; font-weight: 500; fill: #525F7F; text-anchor: end; }
+    .tick-x { font-size: 13px; font-weight: 600; fill: #0A2540; text-anchor: middle; }
+    .tick-sub { font-size: 11.5px; font-weight: 400; fill: #697386; text-anchor: middle; }
+    .val-active { font-size: 13px; font-weight: 700; fill: #0A2540; paint-order: stroke; stroke: #FAFBFD; stroke-width: 4.5px; stroke-linejoin: round; }
+    .val-delta { font-size: 12px; font-weight: 600; fill: #4338CA; }
+    .val-base { font-size: 12.5px; font-weight: 500; fill: #525F7F; paint-order: stroke; stroke: #FAFBFD; stroke-width: 4px; stroke-linejoin: round; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="999" height="371" rx="10" fill="#FAFBFD" stroke="#E3E8EE" stroke-width="1"/>
+
+  <!-- Top Legend & Unit Strip (no duplicated title) -->
+  <line x1="36" y1="34" x2="60" y2="34" stroke="#4F46E5" stroke-width="2.75"/>
+  <circle cx="48" cy="34" r="4.2" fill="#4F46E5" stroke="#FAFBFD" stroke-width="1.5"/>
+  <text x="70" y="38.5" class="f leg-active">Decode buckets 2, 4 (preliminary)</text>
+
+  <line x1="306" y1="34" x2="330" y2="34" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="5 3.5"/>
+  <circle cx="318" cy="34" r="3.6" fill="#FAFBFD" stroke="#64748B" stroke-width="1.6"/>
+  <text x="340" y="38.5" class="f leg-base">Dec 5–6, 2026 baseline</text>
+
+  <text x="960" y="38.5" class="f meta">P90 tok/s/user · higher is better</text>
+
+  <!-- Minimal Horizontal Gridlines -->
+  <line x1="84" y1="94.0" x2="960" y2="94.0" stroke="#E8EEF4" stroke-width="1"/>
+  <text x="72" y="98.5" class="f tick-y">20</text>
+  <line x1="84" y1="146.5" x2="960" y2="146.5" stroke="#E8EEF4" stroke-width="1"/>
+  <text x="72" y="151.0" class="f tick-y">15</text>
+  <line x1="84" y1="199.0" x2="960" y2="199.0" stroke="#E8EEF4" stroke-width="1"/>
+  <text x="72" y="203.5" class="f tick-y">10</text>
+  <line x1="84" y1="251.5" x2="960" y2="251.5" stroke="#E8EEF4" stroke-width="1"/>
+  <text x="72" y="256.0" class="f tick-y">5</text>
+  <text x="72" y="308.5" class="f tick-y">0</text>
+
+  <!-- Y-Axis Label -->
+  <text x="26" y="192" transform="rotate(-90 26 192)" class="f axis-y">P90 tok/s/user</text>
+
+  <!-- Subtle Lift Tint on Measured Segment (C1 -> C4) -->
+  <polygon points="114.0,95.05 193.35,169.6 193.35,183.25 114.0,157.0" fill="#4F46E5" fill-opacity="0.05"/>
+
+  <!-- Zero Baseline & X Ticks -->
+  <line x1="84" y1="304" x2="960" y2="304" stroke="#CBD5E1" stroke-width="1.25"/>
+  <line x1="114.0" y1="304" x2="114.0" y2="310" stroke="#CBD5E1" stroke-width="1.25"/>
+  <text x="114.0" y="328" class="f tick-x">C1</text>
+  <text x="114.0" y="344" class="f tick-sub">1 user</text>
+  <line x1="193.35" y1="304" x2="193.35" y2="310" stroke="#CBD5E1" stroke-width="1.25"/>
+  <text x="193.35" y="328" class="f tick-x">C4</text>
+  <text x="193.35" y="344" class="f tick-sub">4 users</text>
+  <line x1="299.16" y1="304" x2="299.16" y2="310" stroke="#CBD5E1" stroke-width="1.25"/>
+  <text x="299.16" y="328" class="f tick-x">C8</text>
+  <text x="299.16" y="344" class="f tick-sub">8 users</text>
+  <line x1="510.77" y1="304" x2="510.77" y2="310" stroke="#CBD5E1" stroke-width="1.25"/>
+  <text x="510.77" y="328" class="f tick-x">C16</text>
+  <text x="510.77" y="344" class="f tick-sub">16 users</text>
+  <line x1="722.39" y1="304" x2="722.39" y2="310" stroke="#CBD5E1" stroke-width="1.25"/>
+  <text x="722.39" y="328" class="f tick-x">C24</text>
+  <text x="722.39" y="344" class="f tick-sub">24 users</text>
+  <line x1="934.0" y1="304" x2="934.0" y2="310" stroke="#CBD5E1" stroke-width="1.25"/>
+  <text x="934.0" y="328" class="f tick-x">C32</text>
+  <text x="934.0" y="344" class="f tick-sub">32 users</text>
+
+  <!-- Dec 5-6 Baseline Curve -->
+  <polyline points="114.0,157.0 193.35,183.25 299.16,258.43 510.77,293.81 722.39,298.01 934.0,299.17" fill="none" stroke="#94A3B8" stroke-width="1.85" stroke-dasharray="5 4" stroke-linejoin="round"/>
+  <circle cx="114.0" cy="157.0" r="3.8" fill="#FAFBFD" stroke="#64748B" stroke-width="1.75"/>
+  <text x="114.0" y="175.0" text-anchor="middle" class="f val-base">14.0</text>
+  <circle cx="193.35" cy="183.25" r="3.8" fill="#FAFBFD" stroke="#64748B" stroke-width="1.75"/>
+  <text x="193.35" y="201.25" text-anchor="middle" class="f val-base">11.5</text>
+  <circle cx="299.16" cy="258.43" r="3.8" fill="#FAFBFD" stroke="#64748B" stroke-width="1.75"/>
+  <text x="299.16" y="247.43" text-anchor="middle" class="f val-base">4.34</text>
+  <circle cx="510.77" cy="293.81" r="3.8" fill="#FAFBFD" stroke="#64748B" stroke-width="1.75"/>
+  <text x="510.77" y="282.81" text-anchor="middle" class="f val-base">0.97</text>
+  <circle cx="722.39" cy="298.01" r="3.8" fill="#FAFBFD" stroke="#64748B" stroke-width="1.75"/>
+  <text x="722.39" y="287.01" text-anchor="middle" class="f val-base">0.57</text>
+  <circle cx="934.0" cy="299.17" r="3.8" fill="#FAFBFD" stroke="#64748B" stroke-width="1.75"/>
+  <text x="934.0" y="288.17" text-anchor="middle" class="f val-base">0.46</text>
+
+  <!-- Measured Decode Buckets 2, 4 Curve -->
+  <polyline points="114.0,95.05 193.35,169.6" fill="none" stroke="#4F46E5" stroke-width="2.85" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="114.0" y1="152.0" x2="114.0" y2="101.05" stroke="#C7D2FE" stroke-width="1.5"/>
+  <circle cx="114.0" cy="95.05" r="4.6" fill="#4F46E5" stroke="#FAFBFD" stroke-width="1.8"/>
+  <circle cx="193.35" cy="169.6" r="4.6" fill="#4F46E5" stroke="#FAFBFD" stroke-width="1.8"/>
+  <text x="114.0" y="83.05" text-anchor="middle" class="f val-active">19.9 <tspan class="val-delta">(+42%)</tspan></text>
+  <text x="201.35" y="157.6" text-anchor="start" class="f val-active">12.8 <tspan class="val-delta">(+11%)</tspan></text>
+</svg>

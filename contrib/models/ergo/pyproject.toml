@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77.0.3,<80.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ergo-neuron"
+version = "0.1.0"
+description = "Amazon Ergo (ErgoForCausalLM) for vLLM Neuron on Trn2 (contrib model)"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+dependencies = []  # runs inside a vllm-neuron environment
+
+# vLLM calls register() in every process (API server, engine, workers).
+[project.entry-points."vllm.general_plugins"]
+ergo = "ergo_neuron:register"
+
+[tool.setuptools]
+package-dir = {"ergo_neuron" = "src"}
+packages = ["ergo_neuron", "ergo_neuron.kernels"]

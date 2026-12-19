@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-10",
+  "model": "Amazon-FMR/Ergo",
+  "checkpoint_revision": "746d7568105afa62f08e88f7632cef007897e1be",
+  "instance_type": "trn2.48xlarge",
+  "chips_used": 16,
+  "logical_neuroncores": 64,
+  "parallelism": {
+    "tensor_parallel_size": 64,
+    "decode_context_parallel_size": 8
+  },
+  "neuron_sdk": "2.33.1 (vllm-neuron 0.29.0.1.2.0, vLLM 0.29.0, neuronx-cc 2.28.7631.0, nki 0.7.0)",
+  "engine": "Covex-Code/covex-neuron main 96f0d9e with contrib/models/ergo",
+  "change": {
+    "num_seqs_buckets": {
+      "before": [
+        1,
+        8,
+        16,
+        32
+      ],
+      "after": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ]
+    },
+    "engine_code_changed": false
+  },
+  "baseline": "2026-12-05-ergo-agentx-baseline (c1, c4): fork ef0e8a8, another box of the same type and AMI; not a same-instance A/B",
+  "workload": "AgentX (semianalysis_cc_traces_weka_062126, agentx-harness 1.0.12, 512K max context, default warmup)",
+  "scorer": "benchmarks/agentx/score.py (--chips 16)",
+  "price_basis_usd_per_chip_hour": {
+    "sa": 0.58,
+    "aws_capacity_block": 2.235
+  },
+  "sanitized_records": {
+    "c1": "2026-12-10-ergo-decode-buckets/c1/profile_export.jsonl",
+    "c4": "2026-12-10-ergo-decode-buckets/c4/profile_export.jsonl"
+  },
+  "points": {
+    "c1": {
+      "concurrency": 1,
+      "valid_window_1h": true,
+      "duration_s": 3603.3,
+      "profiling_requests_ok": 160,
+      "profiling_requests_error": 1,
+      "warmup_requests_ok": 0,
+      "warmup_requests_error": 11,
+      "requests_per_min": 2.664,
+      "mean_input_tokens": 139081,
+      "mean_output_tokens": 623,
+      "p90_interactivity_tok_s_per_user": 19.871,
+      "mean_interactivity_tok_s_per_user": 28.68,
+      "itl_p50_ms": 30.67,
+      "itl_p90_ms": 50.324,
+      "ttft_p50_s": 1.36,
+      "ttft_p90_s": 3.91,
+      "e2e_p50_s": 8.28,
+      "e2e_p90_s": 60.89,
+      "output_tok_s_per_chip": 1.729,
+      "total_tok_s_per_chip": 387.7,
+      "total_tokens_per_usd_millions_derived": {
+        "sa": 2.406,
+        "aws_capacity_block": 0.625
+      },
+      "baseline_2026_12_05": {
+        "p90_interactivity_tok_s_per_user": 13.967,
+        "itl_p50_ms": 30.31,
+        "itl_p90_ms": 71.598,
+        "ttft_p50_s": 1.51,
+        "ttft_p90_s": 4.08,
+        "e2e_p50_s": 11.45,
+        "e2e_p90_s": 74.81,
+        "total_tok_s_per_chip": 366.0,
+        "profiling_requests_ok": 141,
+        "profiling_requests_error": 1
+      },
+      "p90_change_pct": 42.3
+    },
+    "c4": {
+      "concurrency": 4,
+      "valid_window_1h": true,
+      "duration_s": 3595.3,
+      "profiling_requests_ok": 195,
+      "profiling_requests_error": 1,
+      "warmup_requests_ok": 18,
+      "warmup_requests_error": 26,
+      "requests_per_min": 3.254,
+      "mean_input_tokens": 187141,
+      "mean_output_tokens": 945,
+      "p90_interactivity_tok_s_per_user": 12.764,
+      "mean_interactivity_tok_s_per_user": 17.0,
+      "itl_p50_ms": 53.17,
+      "itl_p90_ms": 78.344,
+      "ttft_p50_s": 1.86,
+      "ttft_p90_s": 6.54,
+      "e2e_p50_s": 17.28,
+      "e2e_p90_s": 209.52,
+      "output_tok_s_per_chip": 3.202,
+      "total_tok_s_per_chip": 637.6,
+      "total_tokens_per_usd_millions_derived": {
+        "sa": 3.957,
+        "aws_capacity_block": 1.027
+      },
+      "baseline_2026_12_05": {
+        "p90_interactivity_tok_s_per_user": 11.475,
+        "itl_p50_ms": 73.29,
+        "itl_p90_ms": 87.144,
+        "ttft_p50_s": 1.86,
+        "ttft_p90_s": 5.75,
+        "e2e_p50_s": 23.03,
+        "e2e_p90_s": 210.66,
+        "total_tok_s_per_chip": 599.1,
+        "profiling_requests_ok": 179,
+        "profiling_requests_error": 0
+      },
+      "p90_change_pct": 11.2
+    }
+  },
+  "accuracy": {
+    "gsm8k_nothink": {
+      "correct": 1240,
+      "of": 1319,
+      "accuracy": 0.9401,
+      "reference_2026_12_09": {
+        "correct": 1238,
+        "accuracy": 0.9386
+      },
+      "lost": 0,
+      "gained": 2,
+      "identical_text": 1202
+    },
+    "small_batch": {
+      "n": 32,
+      "identical_alone_vs_2026_12_09": 32,
+      "identical_b2_vs_alone": 11,
+      "identical_b4_vs_alone": 11,
+      "errors": 0,
+      "reference_2026_12_09_identical_b32_vs_alone": 12
+    }
+  },
+  "costs": {
+    "cold_start_s": {
+      "before_2026_12_09": 3471,
+      "after": 4704
+    },
+    "kv_pool_tokens": {
+      "before": 3162620,
+      "after": 3162620
+    }
+  },
+  "limits": [
+    "one run per side",
+    "not a same-instance A/B",
+    "c8-c32 not rerun",
+    "c4 TTFT p90 +14 % (paired +11 %), cause not established"
+  ]
+}

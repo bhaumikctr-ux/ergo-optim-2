@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="418" viewBox="0 0 1000 418" role="img" aria-label="Amazon Ergo AgentX throughput frontier, tokens per rental dollar, and P90 time to first token across C1 to C32">
+  <title>Amazon Ergo on Trainium2 — AgentX Throughput Frontier, Rental Economics &amp; P90 TTFT</title>
+  <style>
+    .f { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Helvetica, Arial, sans-serif; font-variant-numeric: tabular-nums; }
+    .leg-active { font-size: 13px; font-weight: 600; fill: #F0F6FC; }
+    .leg-base { font-size: 13px; font-weight: 500; fill: #94A3B8; }
+    .p-title { font-size: 13.5px; font-weight: 700; fill: #F0F6FC; }
+    .p-meta { font-size: 11.5px; font-weight: 500; fill: #7D8590; text-anchor: end; }
+    .axis-lbl { font-size: 12px; font-weight: 600; fill: #94A3B8; text-anchor: middle; }
+    .tick-l { font-size: 11.5px; font-weight: 500; fill: #94A3B8; text-anchor: end; }
+    .tick-r { font-size: 11.5px; font-weight: 500; fill: #94A3B8; text-anchor: start; }
+    .tick-x { font-size: 12px; font-weight: 600; fill: #F0F6FC; text-anchor: middle; }
+    .val-active { font-size: 12px; font-weight: 700; fill: #F0F6FC; paint-order: stroke; stroke: #11161F; stroke-width: 4px; stroke-linejoin: round; }
+    .val-delta { font-size: 11.5px; font-weight: 600; fill: #A5B4FC; }
+    .val-base { font-size: 11.5px; font-weight: 500; fill: #94A3B8; paint-order: stroke; stroke: #11161F; stroke-width: 3.8px; stroke-linejoin: round; }
+    .val-faint { font-size: 11px; font-weight: 500; fill: #7D8590; paint-order: stroke; stroke: #11161F; stroke-width: 3.5px; stroke-linejoin: round; }
+    .foot { font-size: 11px; font-weight: 400; fill: #7D8590; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="999" height="417" rx="10" fill="#11161F" stroke="#28303D" stroke-width="1"/>
+
+  <!-- Shared Legend Strip -->
+  <line x1="36" y1="30" x2="60" y2="30" stroke="#818CF8" stroke-width="2.75"/>
+  <circle cx="48" cy="30" r="4.2" fill="#818CF8" stroke="#11161F" stroke-width="1.5"/>
+  <text x="70" y="34.5" class="f leg-active">Decode buckets 2, 4 (preliminary: C1, C4)</text>
+
+  <line x1="336" y1="30" x2="360" y2="30" stroke="#64748B" stroke-width="1.8" stroke-dasharray="5 3.5"/>
+  <circle cx="348" cy="30" r="3.6" fill="#11161F" stroke="#94A3B8" stroke-width="1.6"/>
+  <text x="370" y="34.5" class="f leg-base">Dec 5–6, 2026 baseline (C1–C32)</text>
+
+  <text x="964" y="34.5" class="f p-meta">1× trn2.48xlarge (16 chips) · 1h per point</text>
+  <line x1="28" y1="50" x2="972" y2="50" stroke="#1E2633" stroke-width="1"/>
+
+  <!-- ================================================================== -->
+  <!-- LEFT PANEL: AgentX Frontier (Throughput & Rental Tokens/$ vs P90)  -->
+  <!-- ================================================================== -->
+  <text x="36" y="74" class="f p-title">AgentX: Throughput &amp; Tokens/$ vs. Interactivity</text>
+  <text x="480" y="74" class="f p-meta">up &amp; right is better</text>
+  <text x="56.0" y="318.0" class="f tick-l">0</text>
+  <text x="422.0" y="318.0" class="f tick-r">0</text>
+  <line x1="64.0" y1="260.0" x2="414.0" y2="260.0" stroke="#1E2633" stroke-width="1"/>
+  <text x="56.0" y="264.0" class="f tick-l">200</text>
+  <text x="422.0" y="264.0" class="f tick-r">0.32M</text>
+  <line x1="64.0" y1="206.0" x2="414.0" y2="206.0" stroke="#1E2633" stroke-width="1"/>
+  <text x="56.0" y="210.0" class="f tick-l">400</text>
+  <text x="422.0" y="210.0" class="f tick-r">0.64M</text>
+  <line x1="64.0" y1="152.0" x2="414.0" y2="152.0" stroke="#1E2633" stroke-width="1"/>
+  <text x="56.0" y="156.0" class="f tick-l">600</text>
+  <text x="422.0" y="156.0" class="f tick-r">0.97M</text>
+  <line x1="64.0" y1="98.0" x2="414.0" y2="98.0" stroke="#1E2633" stroke-width="1"/>
+  <text x="56.0" y="102.0" class="f tick-l">800</text>
+  <text x="422.0" y="102.0" class="f tick-r">1.29M</text>
+  <line x1="64.0" y1="314.0" x2="64.0" y2="319.0" stroke="#334155" stroke-width="1.25"/>
+  <text x="64.0" y="334.0" class="f tick-x">0</text>
+  <line x1="143.55" y1="98.0" x2="143.55" y2="314.0" stroke="#1E2633" stroke-width="1"/>
+  <line x1="143.55" y1="314.0" x2="143.55" y2="319.0" stroke="#334155" stroke-width="1.25"/>
+  <text x="143.55" y="334.0" class="f tick-x">5</text>
+  <line x1="223.09" y1="98.0" x2="223.09" y2="314.0" stroke="#1E2633" stroke-width="1"/>
+  <line x1="223.09" y1="314.0" x2="223.09" y2="319.0" stroke="#334155" stroke-width="1.25"/>
+  <text x="223.09" y="334.0" class="f tick-x">10</text>
+  <line x1="302.64" y1="98.0" x2="302.64" y2="314.0" stroke="#1E2633" stroke-width="1"/>
+  <line x1="302.64" y1="314.0" x2="302.64" y2="319.0" stroke="#334155" stroke-width="1.25"/>
+  <text x="302.64" y="334.0" class="f tick-x">15</text>
+  <line x1="382.18" y1="98.0" x2="382.18" y2="314.0" stroke="#1E2633" stroke-width="1"/>
+  <line x1="382.18" y1="314.0" x2="382.18" y2="319.0" stroke="#334155" stroke-width="1.25"/>
+  <text x="382.18" y="334.0" class="f tick-x">20</text>
+  <line x1="64.0" y1="314.0" x2="414.0" y2="314.0" stroke="#334155" stroke-width="1.25"/>
+  <line x1="64.0" y1="98.0" x2="64.0" y2="314.0" stroke="#334155" stroke-width="1"/>
+  <line x1="414.0" y1="98.0" x2="414.0" y2="314.0" stroke="#334155" stroke-width="1"/>
+  <text x="20" y="206" transform="rotate(-90 20 206)" class="f axis-lbl">Total tok/s/chip</text>
+  <text x="476" y="206" transform="rotate(90 476 206)" class="f axis-lbl">Tokens per rental $ (M tok/$)</text>
+  <text x="239.0" y="358" class="f axis-lbl">P90 decode speed — 1 / P90 ITL (tok/s/user)</text>
+  <polygon points="380.13,209.32 267.06,141.85 246.56,152.24 286.2,215.18" fill="#818CF8" fill-opacity="0.09"/>
+  <line x1="286.2" y1="215.18" x2="380.13" y2="209.32" stroke="#4338CA" stroke-width="1.4" stroke-dasharray="3 3"/>
+  <line x1="246.56" y1="152.24" x2="267.06" y2="141.85" stroke="#4338CA" stroke-width="1.4" stroke-dasharray="3 3"/>
+  <polyline points="286.2,215.18 246.56,152.24 132.98,120.52" fill="none" stroke="#64748B" stroke-width="1.85" stroke-dasharray="5 4" stroke-linejoin="round"/>
+  <polyline points="132.98,120.52 79.35,214.75 73.02,247.93 71.33,266.83" fill="none" stroke="#475569" stroke-width="1.35" stroke-dasharray="2.5 3.5" stroke-linejoin="round"/>
+  <circle cx="286.2" cy="215.18" r="3.8" fill="#11161F" stroke="#94A3B8" stroke-width="1.65"/>
+  <circle cx="246.56" cy="152.24" r="3.8" fill="#11161F" stroke="#94A3B8" stroke-width="1.65"/>
+  <circle cx="132.98" cy="120.52" r="3.8" fill="#11161F" stroke="#94A3B8" stroke-width="1.65"/>
+  <circle cx="79.35" cy="214.75" r="3.3" fill="#11161F" stroke="#64748B" stroke-width="1.65"/>
+  <circle cx="73.02" cy="247.93" r="3.3" fill="#11161F" stroke="#64748B" stroke-width="1.65"/>
+  <circle cx="71.33" cy="266.83" r="3.3" fill="#11161F" stroke="#64748B" stroke-width="1.65"/>
+  <polyline points="380.13,209.32 267.06,141.85" fill="none" stroke="#818CF8" stroke-width="2.85" stroke-linecap="round"/>
+  <circle cx="380.13" cy="209.32" r="4.5" fill="#818CF8" stroke="#11161F" stroke-width="1.75"/>
+  <circle cx="267.06" cy="141.85" r="4.5" fill="#818CF8" stroke="#11161F" stroke-width="1.75"/>
+  <text x="279.2" y="230.18" text-anchor="end" class="f val-base">C1 (366)</text>
+  <text x="238.56" y="167.24" text-anchor="end" class="f val-base">C4 (599)</text>
+  <text x="138.98" y="109.52" text-anchor="middle" class="f val-base">C8 · 717</text>
+  <text x="87.35" y="218.75" text-anchor="start" class="f val-faint">C16 (368)</text>
+  <text x="81.02" y="251.93" text-anchor="start" class="f val-faint">C24 (245)</text>
+  <text x="79.33" y="270.83" text-anchor="start" class="f val-faint">C32 (175)</text>
+  <text x="396.13" y="228.32" text-anchor="end" class="f val-active">C1 · 388 <tspan class="val-delta">(19.9)</tspan></text>
+  <text x="275.06" y="131.85" text-anchor="start" class="f val-active">C4 · 638 <tspan class="val-delta">(12.8)</tspan></text>
+
+  <line x1="500" y1="62" x2="500" y2="366" stroke="#1E2633" stroke-width="1"/>
+
+  <!-- ================================================================== -->
+  <!-- RIGHT PANEL: P90 Time to First Token Across C1-C32 (Log Scale)     -->
+  <!-- ================================================================== -->
+  <text x="520" y="74" class="f p-title">First-Token Wait Across Concurrency</text>
+  <text x="964" y="74" class="f p-meta">P90 TTFT (s, log) · lower is better</text>
+  <text x="574.0" y="318.0" class="f tick-l">1s</text>
+  <line x1="582.0" y1="242.0" x2="964.0" y2="242.0" stroke="#1E2633" stroke-width="1"/>
+  <text x="574.0" y="246.0" class="f tick-l">10s</text>
+  <line x1="582.0" y1="170.0" x2="964.0" y2="170.0" stroke="#1E2633" stroke-width="1"/>
+  <text x="574.0" y="174.0" class="f tick-l">100s</text>
+  <line x1="582.0" y1="98.0" x2="964.0" y2="98.0" stroke="#1E2633" stroke-width="1"/>
+  <text x="574.0" y="102.0" class="f tick-l">1,000s</text>
+  <line x1="582.0" y1="314.0" x2="964.0" y2="314.0" stroke="#334155" stroke-width="1.25"/>
+  <line x1="600.0" y1="314.0" x2="600.0" y2="319.0" stroke="#334155" stroke-width="1.25"/>
+  <text x="600.0" y="334.0" class="f tick-x">C1</text>
+  <line x1="633.48" y1="314.0" x2="633.48" y2="319.0" stroke="#334155" stroke-width="1.25"/>
+  <text x="633.48" y="334.0" class="f tick-x">C4</text>
+  <line x1="678.13" y1="314.0" x2="678.13" y2="319.0" stroke="#334155" stroke-width="1.25"/>
+  <text x="678.13" y="334.0" class="f tick-x">C8</text>
+  <line x1="767.42" y1="314.0" x2="767.42" y2="319.0" stroke="#334155" stroke-width="1.25"/>
+  <text x="767.42" y="334.0" class="f tick-x">C16</text>
+  <line x1="856.71" y1="314.0" x2="856.71" y2="319.0" stroke="#334155" stroke-width="1.25"/>
+  <text x="856.71" y="334.0" class="f tick-x">C24</text>
+  <line x1="946.0" y1="314.0" x2="946.0" y2="319.0" stroke="#334155" stroke-width="1.25"/>
+  <text x="946.0" y="334.0" class="f tick-x">C32</text>
+  <text x="522" y="206" transform="rotate(-90 522 206)" class="f axis-lbl">P90 TTFT (seconds)</text>
+  <text x="773.0" y="358" class="f axis-lbl">Concurrent users (C1–C32)</text>
+  <polyline points="600.0,270.03 633.48,259.3 678.13,260.75 767.42,184.29 856.71,133.8 946.0,113.41" fill="none" stroke="#64748B" stroke-width="1.85" stroke-dasharray="5 4" stroke-linejoin="round"/>
+  <circle cx="600.0" cy="270.03" r="3.8" fill="#11161F" stroke="#94A3B8" stroke-width="1.65"/>
+  <circle cx="633.48" cy="259.3" r="3.8" fill="#11161F" stroke="#94A3B8" stroke-width="1.65"/>
+  <circle cx="678.13" cy="260.75" r="3.8" fill="#11161F" stroke="#94A3B8" stroke-width="1.65"/>
+  <circle cx="767.42" cy="184.29" r="3.8" fill="#11161F" stroke="#94A3B8" stroke-width="1.65"/>
+  <circle cx="856.71" cy="133.8" r="3.8" fill="#11161F" stroke="#94A3B8" stroke-width="1.65"/>
+  <circle cx="946.0" cy="113.41" r="3.8" fill="#11161F" stroke="#94A3B8" stroke-width="1.65"/>
+  <polyline points="600.0,271.36 633.48,255.28" fill="none" stroke="#818CF8" stroke-width="2.85" stroke-linecap="round"/>
+  <circle cx="600.0" cy="271.36" r="4.5" fill="#818CF8" stroke="#11161F" stroke-width="1.75"/>
+  <circle cx="633.48" cy="255.28" r="4.5" fill="#818CF8" stroke="#11161F" stroke-width="1.75"/>
+  <text x="598.0" y="289.36" text-anchor="middle" class="f val-active">3.9s</text>
+  <text x="598.0" y="259.03" text-anchor="middle" class="f val-base">4.1s</text>
+  <text x="633.48" y="243.28" text-anchor="middle" class="f val-active">6.5s</text>
+  <text x="635.48" y="277.3" text-anchor="middle" class="f val-base">5.8s</text>
+  <text x="682.13" y="277.75" text-anchor="middle" class="f val-base">5.5s</text>
+  <text x="759.42" y="176.29" text-anchor="end" class="f val-base">63s</text>
+  <text x="850.71" y="123.80000000000001" text-anchor="end" class="f val-base">318s</text>
+  <text x="946.0" y="102.41" text-anchor="middle" class="f val-base">611s</text>
+
+  <!-- Mandatory Output vs. Total Disclosure & Pricing Basis Footer -->
+  <line x1="28" y1="378" x2="972" y2="378" stroke="#1E2633" stroke-width="1"/>
+  <text x="36" y="399" class="f foot">Total tokens = cached + uncached input + output (C8 peak: 717 total tok/s/chip, 3.35 generated output tok/s/chip) · Rental $: AWS EC2 Capacity Block $35.76/hr ($2.235/chip-hr, us-east-2)</text>
+</svg>
